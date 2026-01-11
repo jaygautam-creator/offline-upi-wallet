@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude cryptographic data from Android backups -->
+    <exclude domain="sharedpref" path="wallet_prefs.xml"/>
+    <exclude domain="database" path="digital_cash_ledger.db"/>
+</full-backup-content>

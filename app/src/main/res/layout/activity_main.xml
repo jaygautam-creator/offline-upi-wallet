@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_light">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DigitalCash Wallet"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnCreateWallet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create Wallet"
+        android:backgroundTint="@color/primary"
+        android:textColor="@color/white"/>
+
+    <Button
+        android:id="@+id/btnSendNfc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send Payment (QR)"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnReceiveNfc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Receive Payment"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnViewLedger"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Ledger"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnSendAudio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send via Audio"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnReceiveAudio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Receive via Audio"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

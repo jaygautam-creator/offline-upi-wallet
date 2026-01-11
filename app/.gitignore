@@ -1,0 +1,12 @@
+/build
+*.iml
+.idea/
+.gradle/
+build/
+local.properties
+*.keystore
+# Android / Gradle
+app/build/
+*.jks
+# OS
+.DS_Store
